@@ -1,5 +1,7 @@
 # =ToNight👋
 
+做点儿自己用的东西。
+
 ## 📁 DSH 插件
 
 - 🧩 **[dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger)** — 在 DSH 设置页按轮查看 token 消耗与人民币费用估算；表格可拖动列宽、全屏展开、导出 CSV，另带 `token_ledger` 工具。MIT 许可，已提交 DSH 插件市场。
