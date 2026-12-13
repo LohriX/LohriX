@@ -10,5 +10,5 @@
 ## 📁 自用应用
 
 - 📱 **[白塔单词 · NewWhiteTower-Vocab](https://github.com/LohriX/NewWhiteTower-Vocab)** — 安卓背单词 App，单文件 HTML + 极薄 WebView 壳。
-- 🍵 **[27966](https://github.com/LohriX/NewWhiteTower-29766)** — 喝水 / 吃药 / 经期 / 步数记录，带系统级提醒，纯本地无后端。
+- 🍵 **[27966 · NewWhiteTower-27966](https://github.com/LohriX/NewWhiteTower-29766)** — 喝水 / 吃药 / 经期 / 步数记录，带系统级提醒，纯本地无后端。
 - 🗓 **[计划表 · NewWhiteTower-plan](https://github.com/LohriX/NewWhiteTower-plan)** — 日课 / 备忘 / 奖励 / 番茄钟，极简计划表。
