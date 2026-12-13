@@ -4,6 +4,7 @@
 
 ## 📁 DSH 插件
 
+- 📝 **[dsh-memo](https://github.com/LohriX/dsh-memo)** — DSH 右侧栏便签：便签墙 + 本会话备忘，置顶、搜索、六色、勾选完成、回收站、Markdown 导出，还能一键引用进输入框；本机 JSON 存储，另带 `memo` 工具。MIT 许可。
 - 🧩 **[dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger)** — DSH 设置页里的用量明细：按轮查看 token 消耗与人民币费用估算，带逐轮耗时与「平均每步」；表格可拖动列宽、全屏展开、导出 CSV，另带 `token_ledger` 工具。MIT 许可，已收录进 DSH 插件市场。
 - 🪙 **[dsh-frugal](https://github.com/LohriX/dsh-frugal)** — DSH 的成本纪律：12 条可勾选规则、行级折叠（保头尾、捞错误行）、重复输出去重、原文保留策略；精简 / 任务两档，设置页与「用量明细」双向联动。MIT 许可。
 
