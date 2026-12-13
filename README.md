@@ -4,10 +4,11 @@
 
 ## 📁 DSH 插件
 
-- 🧩 **[dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger)** — 在 DSH 设置页按轮查看 token 消耗与人民币费用估算；表格可拖动列宽、全屏展开、导出 CSV，另带 `token_ledger` 工具。MIT 许可，已提交 DSH 插件市场。
-- 🪙 **[dsh-frugal](https://github.com/LohriX/dsh-frugal)** — DSH 的成本纪律：十条可勾选规则（新会话、批量、短回答、缓存、工具面、模型路由、谷时、大文件、会话卫生、复盘）+ 行级折叠（保头尾、捞错误行）+ 重复输出去重，收益落盘不清零；设置页与「用量明细」联动。MIT 许可。
+- 🧩 **[dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger)** — DSH 设置页里的用量明细：按轮查看 token 消耗与人民币费用估算，带逐轮耗时与「平均每步」；表格可拖动列宽、全屏展开、导出 CSV，另带 `token_ledger` 工具。MIT 许可，已收录进 DSH 插件市场。
+- 🪙 **[dsh-frugal](https://github.com/LohriX/dsh-frugal)** — DSH 的成本纪律：12 条可勾选规则、行级折叠（保头尾、捞错误行）、重复输出去重、原文保留策略；精简 / 任务两档，设置页与「用量明细」双向联动。MIT 许可。
 
 ## 📁 自用应用
 
 - 📱 **[白塔单词 · NewWhiteTower-Vocab](https://github.com/LohriX/NewWhiteTower-Vocab)** — 安卓背单词 App，单文件 HTML + 极薄 WebView 壳。
+- 🍵 **[27966](https://github.com/LohriX/NewWhiteTower-29766)** — 喝水 / 吃药 / 经期 / 步数记录，带系统级提醒，纯本地无后端。
 - 🗓 **[计划表 · NewWhiteTower-plan](https://github.com/LohriX/NewWhiteTower-plan)** — 日课 / 备忘 / 奖励 / 番茄钟，极简计划表。
