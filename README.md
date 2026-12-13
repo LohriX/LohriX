@@ -4,10 +4,12 @@
 
 ## 📁 DSH 插件
 
-- 📝 **[dsh-memo](https://github.com/LohriX/dsh-memo)** — DSH 右侧栏便签：便签墙 + 本会话备忘，置顶、搜索、六色、勾选完成、回收站、Markdown 导出，一键引用进输入框；完成态自动紧凑并折叠长文。会话页脚显示该会话花费 / 折叠收益 / 缓存命中，可一键生成「成本复盘」「成本归因」便签。本机 JSON 存储，另带 `memo` 工具。MIT 许可。
-- 🧩 **[dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger)** — DSH 设置页里的用量明细：按轮查看 token 消耗与人民币费用估算，带逐轮耗时与「平均每步」；表格可拖动列宽、全屏展开、导出 CSV，另带 `token_ledger` 工具。API 支持 `summary=1` 只取汇总，供便签页按会话取数。MIT 许可，已收录进 DSH 插件市场。
-- 🪙 **[dsh-frugal](https://github.com/LohriX/dsh-frugal)** — DSH 的成本纪律：12 条可勾选规则、行级折叠（保头尾、捞错误行）、重复输出去重、原文保留策略；精简 / 任务两档，设置页与「用量明细」双向联动。`/frugal/api?session=` 可查单个会话的折叠收益，供便签页取数。MIT 许可。
-- 🧰 **[dsh-plugin-kit](https://github.com/LohriX/dsh-plugin-kit)** — 上面三个插件的宿主半边共用件：JSON 状态文件（原子写、写入串行）、带 `auth: required` 的 JSON 路由、请求体读取与 URL 工具。`node sync.mjs` 把 kit 摊进各插件的 `lib/`，插件仓库仍可单独安装。MIT 许可。
+插件均有联动，可按需选择。
+
+- 📝 **[dsh-memo](https://github.com/LohriX/dsh-memo)** — DSH 右侧栏便签：便签墙 + 本会话备忘。会话页脚显示该会话花费 / 折叠收益 / 缓存命中。本机 JSON 存储，另带 `memo` 工具。MIT 许可。
+- 🧩 **[dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger)** — DSH 设置页里的用量明细：按轮查看 token 消耗与人民币费用估算，带逐轮耗时与「平均每步」。API 支持 `summary=1` 只取汇总，供便签页按会话取数。MIT 许可，已收录进 DSH 插件市场。
+- 🪙 **[dsh-frugal](https://github.com/LohriX/dsh-frugal)** — DSH 的成本纪律：12 条可勾选规则；精简 / 任务两档，设置页与「用量明细」双向联动。`/frugal/api?session=` 可查单个会话的折叠收益，供便签页取数。MIT 许可。
+- 🧰 **[dsh-plugin-kit](https://github.com/LohriX/dsh-plugin-kit)** — 上面三个插件的宿主半边共用件。MIT 许可。
 
 ## 📁 自用应用
 
