@@ -26,4 +26,28 @@
 
 ---
 
-<h1>🧩 作品 / Selected Works</h1> <p align="center"><i>一些自己写的小东西：从桌面 AI 宠物到 DeepSeek Harness 插件。</i></p> <h3>🏯 新白塔 · NewWhiteTower</h3> <p align="center"> <a href="https://github.com/LohriX/NewWhiteTower-Cqing"><img src="./works/project-pet.svg" width="400" alt="Project Pet — 本地优先的桌面 AI 宠物" /></a> <a href="https://github.com/LohriX/NewWhiteTower-plan"><img src="./works/plan.svg" width="400" alt="自用计划表 — 日课、备忘、奖励、番茄钟" /></a> <br/> <a href="https://github.com/LohriX/NewWhiteTower-Vocab"><img src="./works/vocab.svg" width="400" alt="白塔单词 — 独立安卓背单词 App" /></a> <a href="https://github.com/LohriX/NewWhiteTower-29766"><img src="./works/health-27966.svg" width="400" alt="27966 健康记录本" /></a> </p> <h3>🔌 DeepSeek Harness 插件</h3> <p align="center"> <a href="https://github.com/LohriX/dsh-memo"><img src="./works/dsh-memo.svg" width="400" alt="dsh-memo — 右侧栏便签墙与会话备忘" /></a> <a href="https://github.com/LohriX/dsh-frugal"><img src="./works/dsh-frugal.svg" width="400" alt="dsh-frugal — 成本纪律与工具输出折叠" /></a> <br/> <a href="https://github.com/LohriX/dsh-token-ledger"><img src="./works/dsh-token-ledger.svg" width="400" alt="dsh-token-ledger — 用量明细" /></a> <a href="https://github.com/LohriX/dsh-progress-nudge"><img src="./works/dsh-progress-nudge.svg" width="400" alt="dsh-progress-nudge — 进度汇报提示" /></a> <br/> <a href="https://github.com/LohriX/dsh-plugin-kit"><img src="./works/dsh-plugin-kit.svg" width="400" alt="dsh-plugin-kit — DSH 插件宿主工具" /></a> </p>
+<h1>🧩 作品 / Selected Works</h1>
+
+<p align="center"><i>一些自己写的小东西：从桌面 AI 宠物到 DeepSeek Harness 插件。</i></p>
+
+<h3 align="center">🏯 新白塔 · NewWhiteTower</h3>
+
+<p align="center">
+  <a href="https://github.com/LohriX/NewWhiteTower-Cqing"><img src="./works/project-pet.svg" width="280" alt="Project Pet — 本地优先的桌面 AI 宠物" /></a>
+  <a href="https://github.com/LohriX/NewWhiteTower-plan"><img src="./works/plan.svg" width="280" alt="自用计划表 — 日课、备忘、奖励、番茄钟" /></a>
+  <br/>
+  <a href="https://github.com/LohriX/NewWhiteTower-Vocab"><img src="./works/vocab.svg" width="280" alt="白塔单词 — 独立安卓背单词 App" /></a>
+  <a href="https://github.com/LohriX/NewWhiteTower-29766"><img src="./works/health-27966.svg" width="280" alt="27966 健康记录本" /></a>
+</p>
+
+<h3 align="center">🔌 DeepSeek Harness 插件</h3>
+
+<p align="center">
+  <a href="https://github.com/LohriX/dsh-memo"><img src="./works/dsh-memo.svg" width="280" alt="dsh-memo — 右侧栏便签墙与会话备忘" /></a>
+  <a href="https://github.com/LohriX/dsh-frugal"><img src="./works/dsh-frugal.svg" width="280" alt="dsh-frugal — 成本纪律与工具输出折叠" /></a>
+  <br/>
+  <a href="https://github.com/LohriX/dsh-token-ledger"><img src="./works/dsh-token-ledger.svg" width="280" alt="dsh-token-ledger — 用量明细" /></a>
+  <a href="https://github.com/LohriX/dsh-progress-nudge"><img src="./works/dsh-progress-nudge.svg" width="280" alt="dsh-progress-nudge — 进度汇报提示" /></a>
+  <br/>
+  <a href="https://github.com/LohriX/dsh-plugin-kit"><img src="./works/dsh-plugin-kit.svg" width="280" alt="dsh-plugin-kit — DSH 插件宿主工具" /></a>
+</p>
