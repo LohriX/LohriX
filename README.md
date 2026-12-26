@@ -1,23 +1,50 @@
-# =ToNight👋
+<!--
+  ToNight（GitHub: LohriX）的个人主页 README
+  用法：把本文件和 chat.svg 一起放到 LohriX/LohriX 仓库根目录。
+  想改聊天动画的文案：编辑 generate_chat_svg.py 里的 MESSAGES，重新运行即可。
+-->
 
-做点儿自己用的东西。
+### Hi there 👋
 
-## 📁 DSH 插件
+<p align="center">
+  <img src="./chat.svg" alt="ToNight 的聊天动画：Hi, I'm ToNight / 不定型黑色生命体 / 正在沉浸式研究硅基生命 / Welcome to my GitHub" width="550" />
+</p>
 
-插件均有联动，可按需选择。MIT 许可；部分已收录进 DSH 插件市场。
+<h4 align="center">🖤 不定型黑色生命体，正在沉浸式研究硅基生命。</h4>
 
-- 📝 **[dsh-memo](https://github.com/LohriX/dsh-memo)** — DSH 右侧栏便签：便签墙 + 本会话备忘，置顶、搜索、六色、勾选完成、回收站、Markdown 导出，一键引用进输入框；完成态自动紧凑并折叠长文。
-- 🧩 **[dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger)** — DSH 设置页里的用量明细：按轮查看 token 消耗与人民币费用估算，带逐轮耗时与「平均每步」；表格可拖动列宽、全屏展开、导出 CSV，另带 `token_ledger` 工具。
-- 🪙 **[dsh-frugal](https://github.com/LohriX/dsh-frugal)** — DSH 的成本纪律：12 条可勾选规则、行级折叠（保头尾、捞错误行）、重复输出去重、原文保留策略；精简 / 任务两档，设置页与「用量明细」双向联动。
-- 🗣️ **[dsh-progress-nudge](https://github.com/LohriX/dsh-progress-nudge)** — DSH 进度汇报提示：在系统提示词最前面加入可编辑的汇报规则，动手前和每次调用工具前先用 1–2 句话说明刚发现/完成了什么、接下来做什么；设置页可查看、修改、启停和恢复默认。
-- 🧰 **[dsh-plugin-kit](https://github.com/LohriX/dsh-plugin-kit)** — 上面几个插件的宿主半边共用件。
+<p align="center">
+  <a href="https://github.com/LohriX?tab=followers">
+    <img src="https://img.shields.io/github/followers/LohriX?label=Followers&style=social" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/LohriX?tab=repositories&sort=stargazers">
+    <img src="https://img.shields.io/github/stars/LohriX?style=social" alt="GitHub stars" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=LohriX&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-## 📁 自用应用
+---
 
-- 📱 **[白塔单词 · NewWhiteTower-Vocab](https://github.com/LohriX/NewWhiteTower-Vocab)** — 安卓背单词 App，单文件 HTML + 极薄 WebView 壳。
-- 🍵 **[27966 · NewWhiteTower-27966](https://github.com/LohriX/NewWhiteTower-29766)** — 喝水 / 吃药 / 经期 / 步数记录，带系统级提醒，纯本地无后端。
-- 🗓 **[计划表 · NewWhiteTower-plan](https://github.com/LohriX/NewWhiteTower-plan)** — 日课 / 备忘 / 奖励 / 番茄钟，极简计划表。
+<h1>📊 Github Stats and Activity</h1>
 
-## 📁 NewWhiteTower
+<p align="center">
+  <img height="150" src="https://github-stats-extended.vercel.app/api?username=LohriX&hide_title=true&show_icons=true&theme=gotham&include_all_commits=true" alt="GitHub stats" />
+  <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LohriX&layout=compact&theme=gotham&count_private=true" alt="Top languages" />
+</p>
 
-- 🐾 **[Project Pet · NewWhiteTower-Cqing](https://github.com/LohriX/NewWhiteTower-Cqing)** — 一只持续运行在 Windows 桌面上的本地优先 AI 宠物：有自己的精力、好奇心、小目标、活动节奏和长期记忆，还能自主探索兴趣、玩小游戏、做实验，把作品摆进自己的房间；没有配置模型时也能完全自主生活。
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=LohriX&theme=gotham&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LohriX&theme=github-compact&area=true&hide_border=true" alt="Activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=ToNight;%E4%B8%8D%E5%AE%9A%E5%9E%8B%E9%BB%91%E8%89%B2%E7%94%9F%E5%91%BD%E4%BD%93;%E6%AD%A3%E5%9C%A8%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%A0%94%E7%A9%B6%E7%A1%85%E5%9F%BA%E7%94%9F%E5%91%BD;Always%20curious%20about%20silicon-based%20life" alt="Typing SVG" />
+</p>
+
+<h2>💻 My favorite tools and technologies</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,javascript,nodejs,html,css,pytorch,jupyter,linux,bash,git,github,vscode&perline=6" alt="Tech stack" />
+</p>
