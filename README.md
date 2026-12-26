@@ -1,7 +1,7 @@
 ### Hi there 👋
 
-<h4 align="center">=ToNight 
-  不定型黑色生命体，正在沉浸式研究硅基生命。</h4>
+<h4 align="center">=ToNight </h4>
+<h4 align="center">不定型黑色生命体，正在沉浸式研究硅基生命。</h4>
 
 <p align="center">
   <a href="https://github.com/LohriX?tab=followers">
@@ -32,10 +32,4 @@
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=ToNight;%E4%B8%8D%E5%AE%9A%E5%9E%8B%E9%BB%91%E8%89%B2%E7%94%9F%E5%91%BD%E4%BD%93;%E6%AD%A3%E5%9C%A8%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%A0%94%E7%A9%B6%E7%A1%85%E5%9F%BA%E7%94%9F%E5%91%BD;Always%20curious%20about%20silicon-based%20life" alt="Typing SVG" />
-</p>
-
-<h2>💻 My using AI</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=Deepseek&perline=6" alt="Tech stack" />
 </p>
