@@ -28,8 +28,6 @@
 
 <h1>🧩 作品 / Selected Works</h1>
 
-<p align="center"><i>一些自己写的小东西：从桌面 AI 宠物到 DeepSeek Harness 插件。</i></p>
-
 <h3 align="center">🏯 新白塔 · NewWhiteTower</h3>
 
 <p align="center">
