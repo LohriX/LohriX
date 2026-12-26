@@ -20,4 +20,4 @@
 
 ## 📁 NewWhiteTower
 
-- 🐾 **[Project Pet · NewWhiteTower-Cqing](https://github.com/LohriX/NewWhiteTower-Cqing)** — 一只持续运行在 Windows 桌面上的本地优先 AI 宠物：有自己的精力、好奇心、小目标、活动节奏和长期记忆，还能自主探索兴趣、玩小游戏、创作、做实验，把作品摆进自己的房间；没有配置模型时也能完全自主生活。
+- 🐾 **[Project Pet · NewWhiteTower-Cqing](https://github.com/LohriX/NewWhiteTower-Cqing)** — 一只持续运行在 Windows 桌面上的本地优先 AI 宠物：有自己的精力、好奇心、小目标、活动节奏和长期记忆，还能自主探索兴趣、玩小游戏、做实验，把作品摆进自己的房间；没有配置模型时也能完全自主生活。
