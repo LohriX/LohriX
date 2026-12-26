@@ -3,16 +3,6 @@
 <h4 align="center">=ToNight </h4>
 <h4 align="center">不定型黑色生命体，正在沉浸式研究硅基生命。</h4>
 
-<p align="center">
-  <a href="https://github.com/LohriX?tab=followers">
-    <img src="https://img.shields.io/github/followers/LohriX?label=Followers&style=social" alt="GitHub followers" />
-  </a>
-  <a href="https://github.com/LohriX?tab=repositories&sort=stargazers">
-    <img src="https://img.shields.io/github/stars/LohriX?style=social" alt="GitHub stars" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=LohriX&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
 ---
 
 <h1>📊 Github Stats and Activity</h1>
