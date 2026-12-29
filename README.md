@@ -20,10 +20,6 @@
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LohriX&theme=github-compact&area=true&hide_border=true" alt="Activity graph" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=ToNight;%E4%B8%8D%E5%AE%9A%E5%9E%8B%E9%BB%91%E8%89%B2%E7%94%9F%E5%91%BD%E4%BD%93;%E6%AD%A3%E5%9C%A8%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%A0%94%E7%A9%B6%E7%A1%85%E5%9F%BA%E7%94%9F%E5%91%BD;Always%20curious%20about%20silicon-based%20life" alt="Typing SVG" />
-</p>
-
 ---
 
 <h1>🧩 作品 / Selected Works</h1>
